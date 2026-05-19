@@ -1,0 +1,12 @@
+0 verbose cli /Users/macbookair/.nvm/versions/node/v22.22.2/bin/node /Users/macbookair/.nvm/versions/node/v22.22.2/bin/npm
+1 info using npm@10.9.7
+2 info using node@v22.22.2
+3 silly config load:file:/Users/macbookair/.nvm/versions/node/v22.22.2/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/macbookair/Documents/expo-boneyardjs/.npmrc
+5 silly config load:file:/Users/macbookair/Documents/expo-boneyardjs/.home/.npmrc
+6 silly config load:file:/Users/macbookair/.nvm/versions/node/v22.22.2/etc/npmrc
+7 verbose title npm run web --port 8083
+8 verbose argv "run" "web" "--" "--port" "8083"
+9 verbose logfile logs-max:10 dir:/Users/macbookair/Documents/expo-boneyardjs/.home/.npm/_logs/2026-05-19T06_17_37_617Z-
+10 verbose logfile /Users/macbookair/Documents/expo-boneyardjs/.home/.npm/_logs/2026-05-19T06_17_37_617Z-debug-0.log
+11 silly logfile done cleaning log files
